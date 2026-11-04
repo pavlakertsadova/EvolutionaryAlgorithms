@@ -1,0 +1,12 @@
+qiskit>=1.2
+qiskit-aer>=0.15
+deap>=1.4
+cma>=3.3
+scipy>=1.11
+numpy>=1.26
+networkx>=3.2
+pandas>=2.1
+matplotlib>=3.8
+plotly>=5.20
+streamlit>=1.50
+pytest>=8

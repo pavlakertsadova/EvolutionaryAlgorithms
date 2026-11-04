@@ -1,0 +1,3 @@
+graph_type,n,p,median_cmaes,median_cobyla,median_ga,median_diff_ga,pvalue_ga_vs_cobyla,median_diff_cmaes,pvalue_cmaes_vs_cobyla,holm_ga_vs_cobyla,holm_cmaes_vs_cobyla
+regular,8,3,0.8727,0.8899,0.8881,-0.006196,0.230513,-0.014986,0.003654,0.230513,0.014618
+weighted,8,3,0.7681,0.7886,0.805,0.027803,0.029575,-0.028132,0.105398,0.088726,0.210796
